@@ -1,7 +1,6 @@
-// Supabase에서 복사한 값 두 개를 따옴표 안에 붙여 넣으세요.
-// 비워 두면 홈페이지가 "체험판"으로 열립니다.
+// 홈페이지와 Supabase를 연결하는 설정입니다. 고치지 않아도 됩니다.
 // 주의: sb_secret_ 으로 시작하는 키는 절대 넣지 마세요.
 window.SITE_CONFIG = {
-  url: "",   // 예: https://abcdefgh.supabase.co
-  key: ""    // 예: sb_publishable_ 로 시작하는 키
+  url: "https://yqbxruipswnpnapolppc.supabase.co",
+  key: "sb_publishable_m2sEC0hgvfBKChFycTdIUQ_zYSgHXuI"
 };
